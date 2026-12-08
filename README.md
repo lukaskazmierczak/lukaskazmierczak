@@ -38,7 +38,7 @@ I've been programming since middle school and enjoy applying what I've learned t
 **Java Programming** <br>
 >Collection of Java programming projects and coursework demonstrating computational problem-solving and programming fundamentals as part of AP Computer Science A and initial Java coding classes. (6/2026)
 
-[Java Projects](https://github.com/lukaskazmierczak/Java) · Run demo: [Rock, Paper, Scissors](https://lukaskazmierczak.github.io/run/rock-paper-scissors-java.html) · [Emoji Battle](https://lukaskazmierczak.github.io/run/emoji-battle.html) · [Magic Square](https://lukaskazmierczak.github.io/run/magic-square.html) · [Recursive Flood Fill](https://lukaskazmierczak.github.io/run/flood-fill.html) · Watch: [SpiralBug](https://lukaskazmierczak.github.io/run/spiralbug.html)<br>
+[Java Projects](https://github.com/lukaskazmierczak/Java) · Run demo: [Emoji Battle](https://lukaskazmierczak.github.io/run/emoji-battle.html) · [Magic Square](https://lukaskazmierczak.github.io/run/magic-square.html) · [Recursive Flood Fill](https://lukaskazmierczak.github.io/run/flood-fill.html) · Watch: [SpiralBug](https://lukaskazmierczak.github.io/run/spiralbug.html)<br>
 
 **Engineering - Skateboard CAD Model**
 >Designed a 3D skateboard model using Onshape, applying CAD modeling and mechanical assembly concepts as part of Intro to Engineering course. (6/2025)
@@ -53,4 +53,4 @@ I've been programming since middle school and enjoy applying what I've learned t
 **Python Programming**
 >Foundational Python programming projects, interactive applications, games, and websites developed through a four-course sequence culminating in a project-based capstone. (2/2023)
 
-[Python Projects](https://github.com/lukaskazmierczak/Python_Web_Dev) · Run demo: [Wizard Game](https://lukaskazmierczak.github.io/run/wizard-game.html) · [Rock Paper Scissors](https://lukaskazmierczak.github.io/run/rock-paper-scissors-python.html)
+[Python Projects](https://github.com/lukaskazmierczak/Python_Web_Dev) · Run demo: [Wizard Game](https://lukaskazmierczak.github.io/run/wizard-game.html)
