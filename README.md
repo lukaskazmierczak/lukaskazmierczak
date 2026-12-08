@@ -41,7 +41,7 @@ I've been programming since middle school and enjoy applying what I've learned t
 **Engineering - Skateboard CAD Model**
 >Designed a 3D skateboard model using Onshape, applying CAD modeling and mechanical assembly concepts as part of Intro to Engineering course. (6/2025)
 
-[Onshape Skateboard CAD Model](https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model) · [🖼 See the model](https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1)
+[Onshape Skateboard CAD Model](https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model) · [See it](https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1)
 
 **Javascript/Web Development**
 >Interactive web applications and games developed using HTML, CSS, JavaScript, and jQuery through a four-course web development sequence, including responsive design and a project-based capstone. (6/2024)
