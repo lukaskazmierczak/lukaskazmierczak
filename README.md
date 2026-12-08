@@ -1,17 +1,17 @@
 # Hi, I'm Lukas Kazmierczak
-<img align="left" width="210" height="280" alt="Lukas Profile Photo (2)" src="https://github.com/user-attachments/assets/18fd3add-057b-425d-a424-b6de1a25963d" />
+<img align="left" width="315" height="420" alt="Lukas Profile Photo (2)" src="https://github.com/user-attachments/assets/18fd3add-057b-425d-a424-b6de1a25963d" />
 
 I'm a high school student interested in quantum computing, computer science, and engineering, particularly how computational methods can help solve complex scientific problems.
 I've been programming since middle school and enjoy applying what I've learned to research, simulations, and independent projects.
 
 **📂 Portfolio:** [Website](https://lukaskazmierczak.github.io) · [Coding & Research Journey (skills progression)](https://github.com/users/lukaskazmierczak/projects/2/views/5)
 
-<br clear="left"/>
-
 ### Research & Current Interests
 **-Quantum Cryptography:** Completed a five-week mentored research project investigating hybrid B92 and GHZ-based quantum key distribution using Python and Cirq. <br>
 **-Quantum Error Correction:** Currently conducting AP Research examining how quantum information can be protected against noise and errors. <br>
 **-Research Interests:** Quantum algorithms, entanglement, fault-tolerant quantum computing, quantum communication, and computational simulation. <br>
+
+<br clear="left"/>
 
 ### Programming & Technical Skills  
 
