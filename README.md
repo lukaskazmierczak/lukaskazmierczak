@@ -4,12 +4,12 @@
 I'm a high school student interested in quantum computing, computer science, and engineering, particularly how computational methods can help solve complex scientific problems.
 I've been programming since middle school and enjoy applying what I've learned to research, simulations, and independent projects.
 
-**Research & Current Interests**<br>
+### Research & Current Interests
 **-Quantum Cryptography:** Completed a five-week mentored research project investigating hybrid B92 and GHZ-based quantum key distribution using Python and Cirq. <br>
 **-Quantum Error Correction:** Currently conducting AP Research examining how quantum information can be protected against noise and errors. <br>
 **-Research Interests:** Quantum algorithms, entanglement, fault-tolerant quantum computing, quantum communication, and computational simulation. <br>
 
-### Programming & Technical Skills ### <br>
+### Programming & Technical Skills  
 
 **Languages:**
 ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -23,7 +23,7 @@ I've been programming since middle school and enjoy applying what I've learned t
 **Engineering & Design:** Onshape CAD, 3D modeling, mechanical assembly <br>
 **Tools:** GitHub, Google Colab <br>
 
-**Selected Projects**
+### Selected Projects 
 
 **Quantum Computing Research — B92 QKD & GHZ-State Generation** <br>
 ><img align="left" width="1120" height="360" alt="Quantum_Research_Presentation_full_methodology" src="https://github.com/user-attachments/assets/7b048b20-c7b3-40e9-b632-2425c658169c" />
