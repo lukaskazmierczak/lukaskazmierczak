@@ -31,7 +31,7 @@ I've been programming since middle school and enjoy applying what I've learned t
 [B92 QKD & GHZ-State Generation Algorithm](https://github.com/JK2240/GHZ-Generator-Rodrigo-)<br>
 
 **Java Programming** <br>
->Collection of Java programming projects and coursework demonstrating computational problem-solving and programming fundamentals as part of AP Computer Science A. (6/2026)
+>Collection of Java programming projects and coursework demonstrating computational problem-solving and programming fundamentals as part of AP Computer Science A and initial Java coding classes. (6/2026)
 [AP Computer Science A — Java Projects](https://github.com/lukaskazmierczak/Java_code)<br>
 
 **Engineering - Skateboard CAD Model**
