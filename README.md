@@ -30,7 +30,7 @@ I've been programming since middle school and enjoy applying what I've learned t
 **Quantum Computing Research — B92 QKD & GHZ-State Generation** <br>
 ><img align="left" width="1120" height="360" alt="Quantum_Research_Presentation_full_methodology" src="https://github.com/user-attachments/assets/7b048b20-c7b3-40e9-b632-2425c658169c" />
 >Collaborative quantum computing research investigating a hybrid quantum key distribution model that runs the B92 protocol and three-qubit GHZ-state generation concurrently, then combines their generated keys. Implemented and evaluated using Python and Cirq, including simulations of noise, fidelity, and eavesdropping detection. (8/2026)
-[B92 QKD & GHZ-State Generation Algorithm](https://github.com/JK2240/GHZ-Generator-Rodrigo-) · [▶ Run the demo (Google Colab)](https://colab.research.google.com/github/lukaskazmierczak/GHZ-Generator-Rodrigo-/blob/main/Hybrid_QKD_Demo.ipynb)<br>
+[B92 QKD & GHZ-State Generation Algorithm](https://github.com/JK2240/GHZ-Generator-Rodrigo-) · [▶ Run the demo (Google Colab)](https://colab.research.google.com/github/lukaskazmierczak/GHZ-Generator-Rodrigo-/blob/main/Hybrid_QKD_Demo.ipynb) · [📄 Read the paper](https://drive.google.com/file/d/1KXEhbKR9iyUk3PEXO8ZVtecYkxy8EY1d/view) · [🎥 Watch the presentation](https://drive.google.com/file/d/10WjUZJJ8cntNHcyiHSTgBbIXgUdVbpCj/view)<br>
 
 **Java Programming** <br>
 >Collection of Java programming projects and coursework demonstrating computational problem-solving and programming fundamentals as part of AP Computer Science A and initial Java coding classes. (6/2026)
