@@ -32,7 +32,7 @@ I've been programming since middle school and enjoy applying what I've learned t
 
 **Java Programming** <br>
 >Collection of Java programming projects and coursework demonstrating computational problem-solving and programming fundamentals as part of AP Computer Science A and initial Java coding classes. (6/2026)
-[AP Computer Science A — Java Projects](https://github.com/lukaskazmierczak/Java_code)<br>
+[Java Projects](https://github.com/lukaskazmierczak/Java_code)<br>
 
 **Engineering - Skateboard CAD Model**
 >Designed a 3D skateboard model using Onshape, applying CAD modeling and mechanical assembly concepts as part of Intro to Engineering course. (6/2025)
