@@ -9,7 +9,7 @@ I've been programming since middle school and enjoy applying what I've learned t
 **-Quantum Error Correction:** Currently conducting AP Research examining how quantum information can be protected against noise and errors. <br>
 **-Research Interests:** Quantum algorithms, entanglement, fault-tolerant quantum computing, quantum communication, and computational simulation. <br>
 
-**Programming & Technical Skills** <br>
+### Programming & Technical Skills ### <br>
 
 **Languages:**
 ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
