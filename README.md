@@ -57,4 +57,4 @@ I've been coding since 6th grade, and I like using what I learn for research, si
 [Python Projects](https://github.com/lukaskazmierczak/Python_Web_Dev) · Run [Python Probability Games](https://lukaskazmierczak.github.io/run/probability-games.html) · [Movie Ratings](https://lukaskazmierczak.github.io/run/movie-ratings.html) · [Geometry Assistant](https://lukaskazmierczak.github.io/run/geometry-assistant.html) · [Wizard Game](https://lukaskazmierczak.github.io/run/wizard-game.html)
 
 
-*In December 2026 I reviewed my old coursework, imported it into GitHub, cleaned it up and made run links for a lot of it, with help from an AI assistant. All the projects and research are my own work.*
+*In December 2026 I reviewed my old coursework, imported it into GitHub, cleaned it up and made run links for a lot of it, with help from an AI assistant. All the projects and research are my own work. Going back through five years of code from different classes and places to figure out what I actually learned and how to show it was a really interesting process.*
