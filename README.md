@@ -9,7 +9,7 @@ I've been programming since middle school and enjoy applying what I've learned t
 ### Research & Current Interests
 **-Quantum Cryptography:** Completed the five-week Frontier Technology Institute (FTI, formerly Qubit by Qubit) National High School Quantum Research Program, in collaboration with Columbia Engineering, with a mentored research project investigating hybrid B92 and GHZ-based quantum key distribution using Python and Cirq. <br>
 **-Quantum Error Correction:** Currently conducting AP Research examining how quantum information can be protected against noise and errors, building on AP Seminar (Grade 10, AP exam score 5). <br>
-**-Math & Physics:** Physics (Grade 10, one semester); AP Calculus BC (in progress); college Linear Algebra (dual enrollment), AP Statistics and AP Physics (Mechanics) planned for Grade 12. <br>
+**-Math & Physics:** Physics (Grade 10, one semester); AP Calculus BC (in progress); college Linear Algebra (dual enrollment), Multivariable Calculus, AP Statistics and AP Physics (Mechanics) planned for Grade 12. <br>
 **-Research Interests:** Quantum algorithms, entanglement, fault-tolerant quantum computing, quantum communication, and computational simulation. <br>
 
 <br clear="left"/>
