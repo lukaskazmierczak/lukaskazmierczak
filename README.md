@@ -8,8 +8,8 @@ I've been coding since 6th grade, and I like using what I learn for research, si
 
 ### Research & Current Interests
 **-Quantum Cryptography** · This summer I did the five-week National High School Quantum Research Program at Frontier Technology Institute (FTI, formerly Qubit by Qubit), run with Columbia Engineering. With a mentor and a team, I researched a hybrid way to share secret keys that combines the B92 protocol and GHZ states, using Python and Cirq. <br>
-**-Quantum Error Correction** · For AP Research this year, I'm testing how different types of physical errors change the logical qubit error rate of the Steane code under different amounts of noise. My mentor is Dr. Rodrigo Araiza Bravo, and it ends with a 4,000 to 5,000 word paper and a presentation with an oral defense. It builds on AP Seminar, which I took in 10th grade (I got a 5 on the exam). <br>
-**-Math & Physics** · I took a semester of physics in 10th grade and I'm taking AP Calculus BC now. Next year I'm planning on AP Statistics and AP Physics (Mechanics), plus Linear Algebra, Multivariable Calculus and C++ as college classes. <br>
+**-Quantum Error Correction** · My summer research showed me how much noise matters. Our model had promising results for catching an eavesdropper, but its fidelity dropped fast once we added noise, so this year for AP Research I'm testing how different types of physical errors change the logical qubit error rate of the Steane code under different amounts of noise. My mentor is Dr. Rodrigo Araiza Bravo, and it ends with a 4,000 to 5,000 word paper and a presentation with an oral defense. It builds on AP Seminar, which I took in 10th grade (I got a 5 on the exam). <br>
+**-Math & Science** · I took biology in 9th grade and a semester each of physics and chemistry in 10th grade, and I'm taking AP Calculus BC and AP Chemistry now. Next year I'm planning on AP Statistics and AP Physics (Mechanics), plus Linear Algebra, Multivariable Calculus and C++ as college classes. <br>
 **-What's next** · I want to learn more about quantum algorithms and how quantum computers will fix their own errors. <br>
 
 <br clear="left"/>
