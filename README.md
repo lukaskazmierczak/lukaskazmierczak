@@ -1,6 +1,6 @@
 # Hi, I'm Lukas Kazmierczak
 
-I'm a junior in high school who's into quantum computing, computer science and engineering. I want to use these tools to help my community. The trick will be learning in what way!
+I'm a high school student, class of 2028, who's into quantum computing, computer science and engineering. I want to use these tools to help my community. The trick will be learning in what way!
 I've been coding since 6th grade.
 
 <a href="https://lukaskazmierczak.github.io"><img alt="Portfolio Website" height="48" src="https://img.shields.io/badge/Portfolio%20Website-lukaskazmierczak.github.io-2f3e8f?style=for-the-badge"></a>
@@ -8,9 +8,9 @@ I've been coding since 6th grade.
 Every project with demos you can run is on my portfolio website. The full list of my classes and projects by year is on my [Coding & Research Journey board](https://github.com/users/lukaskazmierczak/projects/2/views/6).
 
 ### Research
-**-Quantum Error Correction** · My summer research showed me how much noise matters. Our model had promising results for catching an eavesdropper, but its fidelity dropped fast once we added noise, so this year for AP Research I'm testing how different types of physical errors change the logical qubit error rate of the Steane code under different amounts of noise. My mentor is Dr. Rodrigo Araiza Bravo, and it ends with a 4,000 to 5,000 word paper and a presentation with an oral defense. <br>
+**-Quantum Error Correction** · My summer research showed me how much noise matters. Our model had promising results for catching an eavesdropper, but its fidelity dropped fast once we added noise, so for AP Research in 2026–27 I'm testing how different types of physical errors change the logical qubit error rate of the Steane code under different amounts of noise. My mentor is Dr. Rodrigo Araiza Bravo, and it ends with a 4,000 to 5,000 word paper and a presentation with an oral defense. <br>
 
-**-Quantum Cryptography** · This summer I did the five-week National High School Quantum Research Program at Frontier Technology Institute (FTI, formerly Qubit by Qubit), run with Columbia Engineering. With a mentor and a team, I researched a hybrid way to share secret keys that combines the B92 protocol and GHZ states, using Python and Cirq. <br>
+**-Quantum Cryptography** · In summer 2026 I did the five-week National High School Quantum Research Program at Frontier Technology Institute (FTI, formerly Qubit by Qubit), run with Columbia Engineering. With a mentor and a team, I researched a hybrid way to share secret keys that combines the B92 protocol and GHZ states, using Python and Cirq. <br>
 
 ### Skills
 
