@@ -1,14 +1,14 @@
 # Hi, I'm Lukas Kazmierczak
 
 I'm a junior in high school who's into quantum computing, computer science and engineering. I want to use these tools to help my community. The trick will be learning in what way!
-I've been coding since 6th grade, and I like using what I learn for research, simulations and my own projects.
+I've been coding since 6th grade.
 
 <a href="https://lukaskazmierczak.github.io"><img alt="Portfolio Website" height="48" src="https://img.shields.io/badge/Portfolio%20Website-lukaskazmierczak.github.io-2f3e8f?style=for-the-badge"></a>
 
 Every project with demos you can run is on my portfolio website. The full list of my classes and projects by year is on my [Coding & Research Journey board](https://github.com/users/lukaskazmierczak/projects/2/views/6).
 
 ### Research
-**-Quantum Error Correction** · My summer research showed me how much noise matters. Our model had promising results for catching an eavesdropper, but its fidelity dropped fast once we added noise, so this year for AP Research I'm testing how different types of physical errors change the logical qubit error rate of the Steane code under different amounts of noise. My mentor is Dr. Rodrigo Araiza Bravo, and it ends with a 4,000 to 5,000 word paper and a presentation with an oral defense. It builds on AP Seminar, which I took in 10th grade (I got a 5 on the exam). <br>
+**-Quantum Error Correction** · My summer research showed me how much noise matters. Our model had promising results for catching an eavesdropper, but its fidelity dropped fast once we added noise, so this year for AP Research I'm testing how different types of physical errors change the logical qubit error rate of the Steane code under different amounts of noise. My mentor is Dr. Rodrigo Araiza Bravo, and it ends with a 4,000 to 5,000 word paper and a presentation with an oral defense. <br>
 
 **-Quantum Cryptography** · This summer I did the five-week National High School Quantum Research Program at Frontier Technology Institute (FTI, formerly Qubit by Qubit), run with Columbia Engineering. With a mentor and a team, I researched a hybrid way to share secret keys that combines the B92 protocol and GHZ states, using Python and Cirq. <br>
 
@@ -22,7 +22,7 @@ Every project with demos you can run is on my portfolio website. The full list o
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) <br>
 **Quantum** · Cirq, simulating quantum circuits, quantum cryptography <br>
 **Algorithms** · Probability simulations, number theory, recursion, sorting, 2D arrays, classes and objects <br>
-**Web** · HTML, CSS and JavaScript games and pages that work on any screen size <br>
+**Web** · HTML, CSS, JavaScript, jQuery, responsive design <br>
 **Engineering** · 3D modeling in Onshape <br>
 **Tools** · GitHub, Google Colab, IntelliJ <br>
 
@@ -43,10 +43,10 @@ Every project with demos you can run is on my portfolio website. The full list o
 
 [Onshape Skateboard CAD Model](https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model) · [See Model](https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1)
 
-**Javascript/Web Development**
+**JavaScript & Web Development**
 >Web apps and games I built with HTML, CSS, JavaScript and jQuery over four web development courses, including responsive design and a final capstone project. (6/2024)
 
-[Javascript Projects](https://github.com/lukaskazmierczak/Javascript_Interactive_Web) · Run [Space Impact](https://lukaskazmierczak.github.io/run/space-impact.html) · [Fruit Zen](https://lukaskazmierczak.github.io/run/fruit-zen.html)
+[JavaScript Projects](https://github.com/lukaskazmierczak/Javascript_Interactive_Web) · Run [Space Impact](https://lukaskazmierczak.github.io/run/space-impact.html) · [Fruit Zen](https://lukaskazmierczak.github.io/run/fruit-zen.html)
 
 **Python Programming**
 >My first Python projects, including apps, games and websites I made over four courses that ended with a capstone project. (2/2023)
