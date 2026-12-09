@@ -28,7 +28,6 @@ Every project with demos you can run is on my portfolio website. The full list o
 ### Projects
 
 **Quantum Computing Research (B92 QKD & GHZ-State Generation)** <br>
-><img align="left" width="213" height="120" alt="Quantum_Research_Presentation_full_methodology" src="images/qkd-slides.gif" />
 >My team built a hybrid quantum key distribution model that runs the B92 protocol and three-qubit GHZ-state generation at the same time, then combines the keys they make. We built and tested it in Python and Cirq, including simulations of noise, fidelity and catching an eavesdropper. (8/2026)
 
 [B92 QKD & GHZ-State Generation Algorithm](https://github.com/JK2240/GHZ-Generator-Rodrigo-) · [Run demo](https://colab.research.google.com/github/lukaskazmierczak/GHZ-Generator-Rodrigo-/blob/main/Hybrid_QKD_Demo.ipynb) · [Read paper](https://drive.google.com/file/d/1KXEhbKR9iyUk3PEXO8ZVtecYkxy8EY1d/view) · [Watch presentation](https://drive.google.com/file/d/10WjUZJJ8cntNHcyiHSTgBbIXgUdVbpCj/view)<br>
