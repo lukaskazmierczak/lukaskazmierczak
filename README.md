@@ -7,7 +7,7 @@ I've been programming since middle school and enjoy applying what I've learned t
 **📂 Portfolio:** [Website](https://lukaskazmierczak.github.io) · [Coding & Research Journey (by research foundation)](https://github.com/users/lukaskazmierczak/projects/2/views/6)
 
 ### Research & Current Interests
-**-Quantum Cryptography:** Completed the five-week Frontier Technology Institute (FTI) National High School Quantum Research Program, in collaboration with Columbia Engineering, with a mentored research project investigating hybrid B92 and GHZ-based quantum key distribution using Python and Cirq. <br>
+**-Quantum Cryptography:** Completed the five-week Frontier Technology Institute (FTI, formerly Qubit by Qubit) National High School Quantum Research Program, in collaboration with Columbia Engineering, with a mentored research project investigating hybrid B92 and GHZ-based quantum key distribution using Python and Cirq. <br>
 **-Quantum Error Correction:** Currently conducting AP Research examining how quantum information can be protected against noise and errors, building on AP Seminar (Grade 10, AP exam score 5). <br>
 **-Research Interests:** Quantum algorithms, entanglement, fault-tolerant quantum computing, quantum communication, and computational simulation. <br>
 
