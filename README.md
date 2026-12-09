@@ -4,17 +4,17 @@
 I'm a junior in high school who's into quantum computing, computer science and engineering. I like figuring out how code can help solve hard science problems.
 I've been coding since 6th grade, and I like using what I learn for research, simulations and my own projects.
 
-**📂 Portfolio** · [Website](https://lukaskazmierczak.github.io) · [Coding & Research Journey (by research foundation)](https://github.com/users/lukaskazmierczak/projects/2/views/6)
+**Portfolio** · [Website](https://lukaskazmierczak.github.io) · [Coding & Research Journey (by research foundation)](https://github.com/users/lukaskazmierczak/projects/2/views/6)
 
 ### Research & Current Interests
 **-Quantum Cryptography** · This summer I did the five-week National High School Quantum Research Program at Frontier Technology Institute (FTI, formerly Qubit by Qubit), run with Columbia Engineering. With a mentor and a team, I researched a hybrid way to share secret keys that combines the B92 protocol and GHZ states, using Python and Cirq. <br>
 **-Quantum Error Correction** · For AP Research this year, I'm testing how different types of physical errors change the logical qubit error rate of the Steane code under different amounts of noise. My mentor is Dr. Rodrigo Araiza Bravo, and it ends with a 4,000 to 5,000 word paper and a presentation with an oral defense. It builds on AP Seminar, which I took in 10th grade (I got a 5 on the exam). <br>
 **-Math & Physics** · I took a semester of physics in 10th grade and I'm taking AP Calculus BC now. Next year I'm planning on AP Statistics and AP Physics (Mechanics), plus Linear Algebra, Multivariable Calculus and C++ as college classes. <br>
-**-What I want to explore next** · Quantum algorithms, entanglement, fault-tolerant quantum computing, quantum communication and computer simulation. <br>
+**-What's next** · I want to learn more about quantum algorithms and how quantum computers will fix their own errors. <br>
 
 <br clear="left"/>
 
-### Programming & Technical Skills  
+### What I code with
 
 **Languages**
 ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -22,13 +22,13 @@ I've been coding since 6th grade, and I like using what I learn for research, si
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) <br>
-**Quantum Computing** · Cirq, quantum circuit simulation, quantum cryptography <br>
-**Algorithms & Programming Concepts** · Probability and simulation, number theory (prime factorization, GCD), recursion, sorting algorithms, two-dimensional arrays, object-oriented programming <br>
-**Web Development** · Responsive design, interactive web applications <br>
-**Engineering & Design** · Onshape CAD, 3D modeling, mechanical assembly <br>
-**Tools** · GitHub, Google Colab <br>
+**Quantum** · Cirq, simulating quantum circuits, quantum cryptography <br>
+**Algorithms** · Probability simulations, number theory, recursion, sorting, 2D arrays, classes and objects <br>
+**Web** · HTML, CSS and JavaScript games and pages that work on any screen size <br>
+**Engineering** · 3D modeling in Onshape <br>
+**Tools** · GitHub, Google Colab, IntelliJ <br>
 
-### Selected Projects 
+### Projects
 
 **Quantum Computing Research (B92 QKD & GHZ-State Generation)** <br>
 ><img align="left" width="213" height="120" alt="Quantum_Research_Presentation_full_methodology" src="images/qkd-slides.gif" />
