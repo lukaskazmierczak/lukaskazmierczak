@@ -1,5 +1,4 @@
 # Hi, I'm Lukas Kazmierczak
-<img align="left" width="315" height="420" alt="Lukas Profile Photo (2)" src="https://github.com/user-attachments/assets/18fd3add-057b-425d-a424-b6de1a25963d" />
 
 I'm a junior in high school who's into quantum computing, computer science and engineering. I like figuring out how code can help solve hard science problems.
 I've been coding since 6th grade, and I like using what I learn for research, simulations and my own projects.
@@ -11,8 +10,6 @@ I've been coding since 6th grade, and I like using what I learn for research, si
 **-Quantum Error Correction** · My summer research showed me how much noise matters. Our model had promising results for catching an eavesdropper, but its fidelity dropped fast once we added noise, so this year for AP Research I'm testing how different types of physical errors change the logical qubit error rate of the Steane code under different amounts of noise. My mentor is Dr. Rodrigo Araiza Bravo, and it ends with a 4,000 to 5,000 word paper and a presentation with an oral defense. It builds on AP Seminar, which I took in 10th grade (I got a 5 on the exam). <br>
 **-Math & Science** · I took biology in 9th grade and a semester each of physics and chemistry in 10th grade, and I'm taking AP Calculus BC and AP Chemistry now. Next year I'm planning on AP Statistics and AP Physics (Mechanics), plus Linear Algebra, Multivariable Calculus and C++ as college classes. <br>
 **-What's next** · I want to learn more about quantum algorithms and how quantum computers will fix their own errors. <br>
-
-<br clear="left"/>
 
 ### What I code with
 
