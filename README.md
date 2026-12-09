@@ -1,6 +1,6 @@
 # Hi, I'm Lukas Kazmierczak
 
-I'm a junior in high school who's into quantum computing, computer science and engineering. I like figuring out how code can help solve hard science problems.
+I'm a junior in high school who's into quantum computing, computer science and engineering. I want to use these tools to help my community. The trick will be learning in what way!
 I've been coding since 6th grade, and I like using what I learn for research, simulations and my own projects.
 
 <a href="https://lukaskazmierczak.github.io"><img alt="Portfolio Website" height="48" src="https://img.shields.io/badge/Portfolio%20Website-lukaskazmierczak.github.io-2f3e8f?style=for-the-badge"></a>
