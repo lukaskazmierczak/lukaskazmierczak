@@ -9,7 +9,7 @@ I've been coding since 6th grade, and I like using what I learn for research, si
 ### Research & Current Interests
 **-Quantum Cryptography** · This summer I did the five-week National High School Quantum Research Program at Frontier Technology Institute (FTI, formerly Qubit by Qubit), run with Columbia Engineering. With a mentor and a team, I researched a hybrid way to share secret keys that combines the B92 protocol and GHZ states, using Python and Cirq. <br>
 **-Quantum Error Correction** · For AP Research this year, I'm studying how quantum information can be protected from noise and errors. It builds on AP Seminar, which I took in 10th grade (I got a 5 on the exam). <br>
-**-Math & Physics** · I took a semester of physics in 10th grade and I'm taking AP Calculus BC now. Next year I'm planning on AP Statistics and AP Physics (Mechanics), plus college Linear Algebra, Multivariable Calculus and C++ through dual enrollment. <br>
+**-Math & Physics** · I took a semester of physics in 10th grade and I'm taking AP Calculus BC now. Next year I'm planning on AP Statistics and AP Physics (Mechanics), plus Linear Algebra, Multivariable Calculus and C++ as college classes. <br>
 **-What I want to explore next** · Quantum algorithms, entanglement, fault-tolerant quantum computing, quantum communication and computer simulation. <br>
 
 <br clear="left"/>
@@ -39,7 +39,7 @@ I've been coding since 6th grade, and I like using what I learn for research, si
 **Java Programming** <br>
 >My Java projects and assignments from AP Computer Science A and my first Java classes, from basic programs to algorithms and object-oriented design. (6/2026)
 
-[Java Projects](https://github.com/lukaskazmierczak/Java) · Run [Coin Toss & Dice](https://lukaskazmierczak.github.io/run/coin-toss-dice.html) · [Number Theory](https://lukaskazmierczak.github.io/run/prime-factorization-gcd.html) · [Fraction Class](https://lukaskazmierczak.github.io/run/fraction-class.html) · [Hailstone](https://lukaskazmierczak.github.io/run/hailstone.html) · [Insertion Sort](https://lukaskazmierczak.github.io/run/insertion-sort.html) · [Magic Square](https://lukaskazmierczak.github.io/run/magic-square.html) · [Recursive Flood Fill](https://lukaskazmierczak.github.io/run/flood-fill.html) · [Emoji Battle](https://lukaskazmierczak.github.io/run/emoji-battle.html) · watch [SpiralBug](https://lukaskazmierczak.github.io/run/spiralbug.html)<br>
+[Java Projects](https://github.com/lukaskazmierczak/Java) · Run [Coin Toss & Dice](https://lukaskazmierczak.github.io/run/coin-toss-dice.html) · [Number Theory](https://lukaskazmierczak.github.io/run/prime-factorization-gcd.html) · [Fraction Class](https://lukaskazmierczak.github.io/run/fraction-class.html) · [Hailstone](https://lukaskazmierczak.github.io/run/hailstone.html) · [Insertion Sort](https://lukaskazmierczak.github.io/run/insertion-sort.html) · [Magic Square](https://lukaskazmierczak.github.io/run/magic-square.html) · [Recursive Flood Fill](https://lukaskazmierczak.github.io/run/flood-fill.html) · [Emoji Battle](https://lukaskazmierczak.github.io/run/emoji-battle.html) · watch [Spiral Bug](https://lukaskazmierczak.github.io/run/spiralbug.html)<br>
 
 **Engineering - Skateboard CAD Model**
 >I designed a 3D skateboard in Onshape for my Intro to Engineering class, modeling each part and putting them together into an assembly. (6/2025)
