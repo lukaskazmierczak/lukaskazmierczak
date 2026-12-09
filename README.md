@@ -4,7 +4,7 @@
 I'm a high school student interested in quantum computing, computer science, and engineering, particularly how computational methods can help solve complex scientific problems.
 I've been programming since middle school and enjoy applying what I've learned to research, simulations, and independent projects.
 
-**📂 Portfolio:** [Website](https://lukaskazmierczak.github.io) · [Coding & Research Journey (skills progression)](https://github.com/users/lukaskazmierczak/projects/2/views/5)
+**📂 Portfolio:** [Website](https://lukaskazmierczak.github.io) · [Coding & Research Journey (by research foundation)](https://github.com/users/lukaskazmierczak/projects/2/views/6)
 
 ### Research & Current Interests
 **-Quantum Cryptography:** Completed a five-week mentored research project investigating hybrid B92 and GHZ-based quantum key distribution using Python and Cirq. <br>
@@ -22,7 +22,7 @@ I've been programming since middle school and enjoy applying what I've learned t
 ![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) <br>
 **Quantum Computing:** Cirq, quantum circuit simulation, quantum cryptography <br>
-**Algorithms & Programming Concepts:** Recursion, sorting algorithms, two-dimensional arrays, object-oriented programming <br>
+**Algorithms & Programming Concepts:** Probability and simulation, number theory (prime factorization, GCD), recursion, sorting algorithms, two-dimensional arrays, object-oriented programming <br>
 **Web Development:** Responsive design, interactive web applications <br>
 **Engineering & Design:** Onshape CAD, 3D modeling, mechanical assembly <br>
 **Tools:** GitHub, Google Colab <br>
@@ -38,7 +38,7 @@ I've been programming since middle school and enjoy applying what I've learned t
 **Java Programming** <br>
 >Collection of Java programming projects and coursework demonstrating computational problem-solving and programming fundamentals as part of AP Computer Science A and initial Java coding classes. (6/2026)
 
-[Java Projects](https://github.com/lukaskazmierczak/Java) · Run demo: [Emoji Battle](https://lukaskazmierczak.github.io/run/emoji-battle.html) · [Magic Square](https://lukaskazmierczak.github.io/run/magic-square.html) · [Recursive Flood Fill](https://lukaskazmierczak.github.io/run/flood-fill.html) · Watch: [SpiralBug](https://lukaskazmierczak.github.io/run/spiralbug.html)<br>
+[Java Projects](https://github.com/lukaskazmierczak/Java) · Run demo: [Coin Toss & Dice](https://lukaskazmierczak.github.io/run/coin-toss-dice.html) · [Prime Factorization & GCD](https://lukaskazmierczak.github.io/run/prime-factorization-gcd.html) · [Hailstone](https://lukaskazmierczak.github.io/run/hailstone.html) · [Insertion Sort](https://lukaskazmierczak.github.io/run/insertion-sort.html) · [Magic Square](https://lukaskazmierczak.github.io/run/magic-square.html) · [Recursive Flood Fill](https://lukaskazmierczak.github.io/run/flood-fill.html) · [Emoji Battle](https://lukaskazmierczak.github.io/run/emoji-battle.html) · Watch: [SpiralBug](https://lukaskazmierczak.github.io/run/spiralbug.html)<br>
 
 **Engineering - Skateboard CAD Model**
 >Designed a 3D skateboard model using Onshape, applying CAD modeling and mechanical assembly concepts as part of Intro to Engineering course. (6/2025)
@@ -48,9 +48,9 @@ I've been programming since middle school and enjoy applying what I've learned t
 **Javascript/Web Development**
 >Interactive web applications and games developed using HTML, CSS, JavaScript, and jQuery through a four-course web development sequence, including responsive design and a project-based capstone. (6/2024)
 
-[Javascript Projects](https://github.com/lukaskazmierczak/Javascript_Interactive_Web) · Run demo: [Space Impact](https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Space%20Impact/Space.html) · [Fruit Zen](https://lukaskazmierczak.github.io/Javascript_Interactive_Web/Fruit%20Zen/Game.html)
+[Javascript Projects](https://github.com/lukaskazmierczak/Javascript_Interactive_Web) · Run demo: [Space Impact](https://lukaskazmierczak.github.io/run/space-impact.html) · [Fruit Zen](https://lukaskazmierczak.github.io/run/fruit-zen.html)
 
 **Python Programming**
 >Foundational Python programming projects, interactive applications, games, and websites developed through a four-course sequence culminating in a project-based capstone. (2/2023)
 
-[Python Projects](https://github.com/lukaskazmierczak/Python_Web_Dev) · Run demo: [Wizard Game](https://lukaskazmierczak.github.io/run/wizard-game.html)
+[Python Projects](https://github.com/lukaskazmierczak/Python_Web_Dev) · Run demo: [Python Probability Games](https://lukaskazmierczak.github.io/run/probability-games.html) · [Movie Ratings](https://lukaskazmierczak.github.io/run/movie-ratings.html) · [Geometry Assistant](https://lukaskazmierczak.github.io/run/geometry-assistant.html) · [Wizard Game](https://lukaskazmierczak.github.io/run/wizard-game.html)
