@@ -3,7 +3,9 @@
 I'm a junior in high school who's into quantum computing, computer science and engineering. I like figuring out how code can help solve hard science problems.
 I've been coding since 6th grade, and I like using what I learn for research, simulations and my own projects.
 
-**Portfolio** · [Website](https://lukaskazmierczak.github.io) · [Coding & Research Journey (by research foundation)](https://github.com/users/lukaskazmierczak/projects/2/views/6)
+<a href="https://lukaskazmierczak.github.io"><img alt="Portfolio Website" height="48" src="https://img.shields.io/badge/Portfolio%20Website-lukaskazmierczak.github.io-2f3e8f?style=for-the-badge"></a>
+
+Every project with demos you can run is on my portfolio website. The full list of my classes and projects by year is on my [Coding & Research Journey board](https://github.com/users/lukaskazmierczak/projects/2/views/6).
 
 ### Research & Current Interests
 **-Quantum Cryptography** · This summer I did the five-week National High School Quantum Research Program at Frontier Technology Institute (FTI, formerly Qubit by Qubit), run with Columbia Engineering. With a mentor and a team, I researched a hybrid way to share secret keys that combines the B92 protocol and GHZ states, using Python and Cirq. <br>
