@@ -38,10 +38,10 @@ Every project with demos you can run is on my portfolio website. The full list o
 
 [Java Projects](https://github.com/lukaskazmierczak/Java) · Run [Coin Toss & Dice](https://lukaskazmierczak.github.io/run/coin-toss-dice.html) · [Number Theory](https://lukaskazmierczak.github.io/run/prime-factorization-gcd.html) · [Fraction Class](https://lukaskazmierczak.github.io/run/fraction-class.html) · [Hailstone](https://lukaskazmierczak.github.io/run/hailstone.html) · [Insertion Sort](https://lukaskazmierczak.github.io/run/insertion-sort.html) · [Magic Square](https://lukaskazmierczak.github.io/run/magic-square.html) · [Recursive Flood Fill](https://lukaskazmierczak.github.io/run/flood-fill.html) · [Emoji Battle](https://lukaskazmierczak.github.io/run/emoji-battle.html) · watch [Spiral Bug](https://lukaskazmierczak.github.io/run/spiralbug.html)<br>
 
-**Engineering - Skateboard CAD Model**
->I designed a 3D skateboard in Onshape for my Intro to Engineering class, modeling each part and putting them together into an assembly. (6/2025)
+**Engineering - Onshape CAD Projects**
+>My projects from Intro to Engineering in the FHPS STEM Academy. I designed a 3D skateboard in Onshape, modeling each part and putting them together into an assembly, built aquaponic siphons, and built a scaled-down wooden model of a shed. (2024–2025)
 
-[Onshape Skateboard CAD Model](https://github.com/lukaskazmierczak/OnShape_CAD_Project_Skateboard-Model) · [See Model](https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1)
+[Onshape CAD Projects](https://github.com/lukaskazmierczak/Onshape_CAD_Projects) · [See Skateboard Model](https://github.com/user-attachments/assets/90e127e7-d670-4b87-88d6-18cd3ab45aa1)
 
 **JavaScript & Web Development**
 >Web apps and games I built with HTML, CSS, JavaScript and jQuery over four web development courses, including responsive design and a final capstone project. (6/2024)
